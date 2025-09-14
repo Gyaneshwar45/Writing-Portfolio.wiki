@@ -10,5 +10,5 @@ I have practical knowledge of version control with Git and hands-on experience w
 
 # Contact Details 
 - 📧 Email: parnategyaneshwar156@gmail.com
-- 🔗 LinkedIn: [Gyaneshwar_LinkedIn](www.linkedin.com/in/gyaneshwar-parnate-9639ba235)
+- 🔗 LinkedIn: [Gyaneshwar Parnate_LinkedIn](www.linkedin.com/in/gyaneshwar-parnate-9639ba235)
 - 📄 Resume: [Gyaneshwar Parnate_Resume.pdf](https://github.com/user-attachments/files/22318826/Gyaneshwar.Parnate_Resume.pdf)
