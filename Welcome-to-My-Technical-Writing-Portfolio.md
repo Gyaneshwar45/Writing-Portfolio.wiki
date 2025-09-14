@@ -3,12 +3,13 @@ Hi, I’m _Gyaneshwar Parnate_, a _Software Technical Writer_ with a passion for
 
 I have practical knowledge of version control with Git and hands-on experience with documentation tools and platforms including **Postman**, **Swagger**, **Docusaurus**, **FrameMaker**, **RoboHelp**, and **Confluence**. My documentation style emphasizes minimalist design, accuracy, and usability, helping both developers and end users achieve their goals efficiently.
 
+## Writing Samples
+Here are some of my selected documentation samples.  
+Click on a topic below to view the full page:
+- [[Quick Start Guide Example]]
 
 
-
-
-
-# Contact Details 
+## Contact Details 
 - 📧 Email: parnategyaneshwar156@gmail.com
 - 📱 Phone: +91-7030767213
 - 🔗 LinkedIn: [Gyaneshwar Parnate_LinkedIn](https://www.linkedin.com/in/gyaneshwar-parnate-9639ba235)
