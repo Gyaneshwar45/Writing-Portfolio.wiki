@@ -6,7 +6,7 @@ I have practical knowledge of version control with Git and hands-on experience w
 ## Writing Samples
 Here are some of my selected documentation samples.  
 Click on a topic below to view the full page:
-
+- [[Quick Start Guide Example]]
 
 
 ## Contact Details 
