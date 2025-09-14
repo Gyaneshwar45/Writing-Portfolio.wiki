@@ -1,0 +1,3 @@
+- 📧 Email: parnategyaneshwar156@gmail.com 
+- 🔗 LinkedIn: [Gyaneshwar Parnate](www.linkedin.com/in/gyaneshwar-parnate-9639ba235)
+- 📄 Resume: [Gyaneshwar_Technical Writer_Resume](url)
